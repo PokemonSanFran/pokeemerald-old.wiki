@@ -506,36 +506,36 @@ We are currently not taking any donations, so please donate to some of our favor
 * [MM](http://google.com)
 
 # Contributors 
-**[Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)**
+## **[Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)**
 * Developed the original Unbound menu
 * Provided a variant of the current background
 * Provided an implementation of fading text
 * Suggested ways reduce size of quests on saveblock2
 
-**[ghoulslash#3839](https://www.pokecommunity.com/member.php?u=581824)**
+## **[ghoulslash#3839](https://www.pokecommunity.com/member.php?u=581824)**
 * [Developed the original Quest Menu](https://www.pokecommunity.com/showthread.php?t=434462)
 * Helped debug adding a new macro to vanilla
 * Helped debug object priority for sprite creation
 * Provided bitwise operation for removing quest status
 
-**HN (PSF Developer)**
+## **HN (PSF Developer)**
 * A lot of these aren't written down because we meet in voice calls, but HN was absolutely instrumental in getting this working.
 
-**[Karathan#1337](https://www.twitch.tv/1337sbird)**
+## **[Karathan#1337](https://www.twitch.tv/1337sbird)**
 * Explained printing encoded strings via MgbaPrintf 
 * Suggested ways reduce size of quests on saveblock2
 * Suggested ways to allocate memory for prepend/append of the quest name
 * Helped debug adding the UI background and palette
 
-**[MCboy#0891](https://github.com/atasro2/pwaa1)**
+## **[MCboy#0891](https://github.com/atasro2/pwaa1)**
 * Helped debug and refactor implementation of fading text
 * Suggested ways to fix the object fading issue
 
-**[Greenphx#5428](https://steamcommunity.com/profiles/76561198798955832) / [MGriffin#3997](https://www.pokecommunity.com/member.php?u=471077) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)**
+## **[Greenphx#5428](https://steamcommunity.com/profiles/76561198798955832) / [MGriffin#3997](https://www.pokecommunity.com/member.php?u=471077) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)**
 * Suggested ways reduce size of quests on saveblock2
 
-**[BSBob#4144](https://github.com/nielsmittertreiner)**
+## **[BSBob#4144](https://github.com/nielsmittertreiner)**
 * Provided implementation for prepend/append of the quest name
 
-**MM (PSF Developer)**
+## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
