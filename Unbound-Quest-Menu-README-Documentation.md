@@ -120,7 +120,7 @@ This feature's save data with 30 parent quests and 30 subquests occupies 25 byte
 
 # Menu Anatomy
 ## Quests
-![Anatomy breakdown of a quest.](https://user-images.githubusercontent.com/77138753/178154613-6ba0ee65-a00c-4c88-b249-4716bb87044b.png)
+![Anatomy breakdown of a quest](https://user-images.githubusercontent.com/77138753/178156627-30b43607-00b8-4258-85b3-5dac6cca948c.png)
 
 * A: Current context of the menu
 * B: Number of quests relevant to this filter mode / number of total quests
@@ -132,7 +132,7 @@ This feature's save data with 30 parent quests and 30 subquests occupies 25 byte
 * H: Description of the quest. There are two variants - one for when the quest is active, and one for when the quest is complete.
 
 ## Subquests
-![Anatomy breakdown of a subquest.](https://user-images.githubusercontent.com/77138753/178154615-23094d61-81ba-41fb-ada5-69e5bde7c9ec.png)
+![Anatomy breakdown of a subquest](https://user-images.githubusercontent.com/77138753/178156639-6df9f93e-a5f3-4bf9-9486-d5258e46d6b2.png)
 
 * A: Name of the parent quest for these subquests
 * B: Number of completed subquests for this parent quest/ number of total subquests for this parent quest
