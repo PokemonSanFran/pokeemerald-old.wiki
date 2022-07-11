@@ -535,7 +535,7 @@ We are currently not taking any donations, so please donate to some of our favor
 * Helped debug and refactor implementation of fading text
 * Suggested ways to fix the object fading issue
 
-## **[Greenphx#5428](https://steamcommunity.com/profiles/76561198798955832) / [MGriffin#3997](https://www.pokecommunity.com/member.php?u=471077) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)**
+## **[Greenphx#5428](https://github.com/Greenphx9) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)**
 * Suggested ways reduce size of quests on saveblock2
 
 ## **[BSBob#4144](https://github.com/nielsmittertreiner)**
