@@ -100,9 +100,20 @@ You cannot use this feature and ghoulslash's quest menu at the same time. You wi
 Unbound's list menus wrap, meaning that when you press up on the first item a list, you are brought to the last item (and vice versa). Emerald has this behavior turned off. Pulling in this branch will turn on this functionality for all list menus in your project. If you do not want this functionality, you will need to disable it.
 
 #### Disabling wrapping
-To remove this functionality, you'll need to make some changes to [`src/list_menu.c`](https://github.com/PokemonSanFran/pokeemerald/blob/668853c9f4e37d93800b8edfcbeae8705e8e50fd/src/list_menu.c#L426-L428).
+To remove this functionality, you'll need to remove some lines from [`src/list_menu.c`](https://github.com/PokemonSanFran/pokeemerald/blob/668853c9f4e37d93800b8edfcbeae8705e8e50fd/src/list_menu.c#L426-L428).
 
 ```diff c
+-   s32 currentPosition = list->scrollOffset + list->selectedRow;
+-    u8 lastPositon = list->template.totalItems - 1;
+-
+    if (JOY_NEW(A_BUTTON))
+    {
+        return list->template.items[list->scrollOffset + list->selectedRow].id;
+    }
+    else if (JOY_NEW(B_BUTTON))
+    {
+        return LIST_CANCEL;
+    }
  else if (JOY_REPEAT(DPAD_UP))
     {
 -        if (currentPosition == 0)
