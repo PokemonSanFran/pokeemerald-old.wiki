@@ -201,7 +201,7 @@ side_quest(
       0 //number of subquest
 ),
 ```
-Add a quest to the end of this struct, found around line 787. An example has been left there for you. 
+Add a quest as the last member of the `sSideQuests` struct.
 
 #### Existing strings
 If you are using an existing location in your game for your map strings, like the Cave of Origin, you can just use the strings listed in [`src/data/region_map/region_map_entries.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/data/region_map/region_map_entries.h), but you'll need the remove the `static` at the beginning of the line of you want to use. This applies to any of the strings here.
