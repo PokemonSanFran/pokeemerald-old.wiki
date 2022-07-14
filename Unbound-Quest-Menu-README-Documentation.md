@@ -151,7 +151,7 @@ This feature's save data with 30 parent quests and 30 subquests occupies 25 byte
 
 * A: Name of the parent quest for these subquests
 * B: Number of completed subquests for this parent quest/ number of total subquests for this parent quest
-* C: Name of the quest.
+* C: Name of the subquest.
 * D: State of the subquest. Only shows if complete.
 * E: Map where the player can go to complete the subquest.
 * F: Subquest's sprite. This can be an object (NPC), item, or Pokémon.
@@ -204,7 +204,7 @@ side_quest(
 Add a quest as the last member of the `sSideQuests` struct.
 
 #### Existing strings
-If you are using an existing location in your game for your map strings, like the Cave of Origin, you can just use the strings listed in [`src/data/region_map/region_map_entries.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/data/region_map/region_map_entries.h), but you'll need the remove the `static` at the beginning of the line of you want to use. This applies to any of the strings here.
+If you are using an existing location in your game for your map strings, like the Cave of Origin, you can just use the strings listed in [`src/data/region_map/region_map_entries.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/data/region_map/region_map_entries.h), but you'll need to remove the `static` at the beginning of the line of you want to use. This applies to any of the strings here.
 
 #### Sprites
 Quests display a sprite of your choice in the bottom left. You can choose between an item, an NPC (object), or a Pokémon.
@@ -553,3 +553,4 @@ We are currently not taking any donations, so please donate to some of our favor
 
 ## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
+* Proof read this documentation
