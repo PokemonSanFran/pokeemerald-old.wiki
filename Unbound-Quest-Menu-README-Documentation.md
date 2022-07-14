@@ -516,9 +516,8 @@ If you got some use out of this feature, please considering donating.
 We are currently not taking any donations, so please donate to some of our favorite charities.
 
 * [Centre for Effective Altruism USA Inc.](https://www.charitynavigator.org/ein/471988398)
+* [Doctors Without Borders, USA](https://www.charitynavigator.org/ein/133433452)
 * [JS](http://google.com)
-* [HN](http://google.com)
-* [MM](http://google.com)
 
 # Contributors 
 ## [Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)
