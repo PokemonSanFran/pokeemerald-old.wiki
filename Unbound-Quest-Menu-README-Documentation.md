@@ -535,7 +535,7 @@ We are currently not taking any donations, so please donate to some of our favor
 ## HN (PSF Developer)
 * A lot of these aren't written down because we meet in voice calls, but HN was absolutely instrumental in getting this working.
 
-## [Karathan#1337](https://www.twitch.tv/1337sbird)
+## [Karathan#1337](https://github.com/SBird1337/)
 * Explained printing encoded strings via MgbaPrintf 
 * Suggested ways reduce size of quests on saveblock2
 * Suggested ways to allocate memory for prepend/append of the quest name
