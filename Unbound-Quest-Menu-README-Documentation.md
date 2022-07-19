@@ -1,7 +1,7 @@
 # Introduction
 ![Demo of all Quest menu features](https://user-images.githubusercontent.com/77138753/178155255-16fa5351-8707-4f80-902e-f74801505cc1.png)
 
-This is a recreation of [Unbound](https://www.pokecommunity.com/showthread.php?t=382178)'s Quest Menu to use in decomp projects. ghoulslash's [Quest Menu](https://www.pokecommunity.com/showthread.php?t=434462) was used as a base, and was modified to mimic Unbound's variant. 
+This is a recreation of [Unbound](https://www.pokecommunity.com/showthread.php?t=382178)'s Quest Menu to use in decomp projects. ghoulslash's [Quest Menu](https://www.pokecommunity.com/showthread.php?t=434462) was used as a base and was modified to mimic Unbound's variant. 
 
 **Thank you very much** to Skeli, ghoulslash, HN, Karathan, Mcboy, Greenphx, BSBob, & MM, who all contributed to this project in some way. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Unbound-Quest-Menu-README-Documentation/_edit#contributions)
 
@@ -10,7 +10,7 @@ This is a recreation of [Unbound](https://www.pokecommunity.com/showthread.php?t
 ### Locked / Unlocked
 ![The cursor is selecting a locked quest.](https://user-images.githubusercontent.com/77138753/178154607-9ccb95f3-83fc-4564-a9b3-9bde3166ee41.png)
 
-If a quest is locked, it appears as "????" in the quest menu. When a quest is unlocked, it's name and details will appear in the menu. Once unlocked, quests should always retain this status.
+If a quest is locked, it appears as "????" in the quest menu. When a quest is unlocked, its name and details will appear in the menu. Once unlocked, quests should always retain this status.
 
 ### Active
 ![The cursor is selecting an active quest.](https://user-images.githubusercontent.com/77138753/178154592-f8b57ce8-dcde-43a3-8bd4-d9ccb678c2a2.png)
@@ -20,19 +20,19 @@ Currently in progress. When a quest is set as active, it is automatically unlock
 ### Reward
 ![The cursor is selecting a reward quest.](https://user-images.githubusercontent.com/77138753/178154614-59ab071d-7d18-4293-a79e-4f6226d324e7.png)
 
-Has been completed, but the player has not recieved the reward for it yet. Reward state quests are no longer active.
+Has been completed, but the player has not received the reward for it yet. Reward state quests are no longer active.
 
 ### Complete
 ![The cursor is selecting a complete quest.](https://user-images.githubusercontent.com/77138753/178154602-8ab220f4-4259-4ac5-9195-53e19a9f66f0.png)
 
-Has been completed and the player has recieved the reward. Complete quests are no longer in the reward state.
+Has been completed and the player has received the reward. Complete quests are no longer in the reward state.
 
 Subquests only have two states - Locked and Complete.
 
 ## Subquests
 ![Demo of the subquest functionality.](https://user-images.githubusercontent.com/77138753/178155037-94102562-40cb-4cb4-8d68-866fd51b42e8.png)
 
-A quest can have children, or subquests. This is for long quests with several different parts that you may want to track individually. Quests that have subquests are designed by the A button icon in the list menu. Pressing A will show all of the subquests and the completion of those quests.
+A quest can have children or subquests. This is for long quests with several different parts that you may want to track individually. Quests that have subquests are designed by the A button icon in the list menu. Pressing A will show all of the subquests and the completion of those quests.
 
 ### Examples
 #### Emerald
@@ -54,7 +54,7 @@ et cetera.
 ## Filter Modes 
 ![Demo of filter mode.](https://user-images.githubusercontent.com/77138753/178154604-f509680b-9301-4fb6-be9e-f4439bcc40a3.png)
 
-If the player presses the R button while in the Quest Menu, they will enter Filter Mode. Filter mode will show all of the quests of a particular state. Players can cycle through the different quest types by repeatedly pressing the R Button. 
+When the player presses the R button while in the Quest Menu, they will enter Filter Mode. Filter mode will show all of the quests of a particular state. Players can cycle through the different quest types by repeatedly pressing the R Button. 
 
 The player's last filter mode is not remembered upon exiting the entire menu, but it is remembered when examining a subquest.
 
@@ -65,9 +65,9 @@ Filter modes do not work when looking at subquests.
 
 If the player presses the Start button while in the Quest Menu, the list of quests within the current view will be sorted alphabetically. 
 
-This sorting will remain if the player changes to a different Filter Mode, will be returned to if the player enters and exits a subquest, but will not be remembered upon exiting the entire menu.
+This sorting will remain if the player changes to a different Filter Mode, will be restored if the player enters and exits a subquest, but will not be remembered upon exiting the entire menu.
 
-Pressing Start will revert back to the default sort.
+Pressing Start will revert to the default sort.
 
 Alphabetical sort does not work when looking at subquests.
 
@@ -81,7 +81,7 @@ Favorite quests are remembered even after the player exits the quest menu.
 Favorite quests do not work when looking at subquests.
 
 # Installation
-These instructions assume that you are able to build [pokeemerald](https://github.com/pret/pokeemerald), have a basic understanding of C, and are familiar with using the ingame scripting language. If you do not, please watch the tutorials series from [Team Aqua's Hideout](https://www.youtube.com/channel/UCVVxdZT8jgRHNhmde63G77Q/videos).
+These instructions assume that you can build [pokeemerald](https://github.com/pret/pokeemerald), have a basic understanding of C, and are familiar with using the in-game scripting language. If you do not, please watch the tutorials series from [Team Aqua's Hideout](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU).
 
 From the root directory of your project, run the following commands in your terminal program of choice:
 
@@ -95,9 +95,9 @@ git pull psf unbound-quest-menu #This pulls in the unbound-quest-menu feature br
 You cannot use this feature and ghoulslash's quest menu at the same time. You will need to use one or the other. If you have already pulled in ghoulslash's, you will need to do some work merging conflicts after pulling this one in.
 
 ### Wrapping menu
-![Gif dispalying the list menu wrapping functionality in Unbound.](https://user-images.githubusercontent.com/77138753/178154617-059e9915-c8a1-4c35-b45f-a42fe8064b97.png)
+![Gif displaying the list menu wrapping functionality in Unbound.](https://user-images.githubusercontent.com/77138753/178154617-059e9915-c8a1-4c35-b45f-a42fe8064b97.png)
 
-Unbound's list menus wrap, meaning that when you press up on the first item a list, you are brought to the last item (and vice versa). Emerald has this behavior turned off. Pulling in this branch will turn on this functionality for all list menus in your project. If you do not want this functionality, you will need to disable it.
+Unbound's list menus wrap, meaning that when you press up on the first item of a list, you are brought to the last item (and vice versa). Emerald has this behavior turned off. Pulling in this branch will turn on this functionality for all list menus in your project. If you do not want this functionality, you will need to disable it.
 
 #### Disabling wrapping
 To remove this functionality, you'll need to remove some lines from [`src/list_menu.c`](https://github.com/PokemonSanFran/pokeemerald/blob/668853c9f4e37d93800b8edfcbeae8705e8e50fd/src/list_menu.c#L426-L428).
@@ -131,14 +131,14 @@ To remove this functionality, you'll need to remove some lines from [`src/list_m
             ListMenuChangeSelection(list, TRUE, 1, TRUE);
 ```
 ### Saveblock2 space
-This feature's save data with 30 parent quests and 30 subquests occupies 25 bytes in Saveblock2. Due to the way the feature has been set up, the current system can only support approximately 100 parent quests and 168 subquests. (Parent quests use 5 bits each, and child quests use 1 bit each.) If you want to add more than that, you will need to free up more space on the saveblock.
+The 30 parent quests and 30 subquests that come with this branch consume 25 bytes in Saveblock2. Due to the way the feature has been set up, the current system can only support approximately 100 parent quests and 168 subquests. (Parent quests use 5 bits each, and child quests use 1 bit each.) If you want to add more than that, you will need to free up more space on the saveblock.
 
 # Menu Anatomy
 ## Quests
 ![Anatomy breakdown of a quest](https://user-images.githubusercontent.com/77138753/178156627-30b43607-00b8-4258-85b3-5dac6cca948c.png)
 
 * A: Current context of the menu
-* B: Number of quests relevant to this filter mode / number of total quests
+* B: Number of quests relevant to this filter mode/number of total quests
 * C: Name of the quest.
 * D: Indicates that this quest has subquests.
 * E: State of the quest.
@@ -168,7 +168,7 @@ There are 30 blank parent quests for you to edit.
 #define QUEST_INFINITY_STONES 30
 #define QUEST_COUNT     (QUEST_INFINITY_STONES + 1)
 ```
-Add a quest define at the end of this list. You can name these whatever you want, like `QUEST_INFINITY_STONES`. These are the names you will use in when you are scripting to refer to the quests. You will also need to update the value of QUEST\_COUNT to be your last quest in the list, +1.
+Add a quest definition at the end of this list. You can name these whatever you want, like `QUEST_INFINITY_STONES`. These are the names you will use when you are scripting to refer to the quests. You will also need to update the value of QUEST\_COUNT to be your last quest in the list, +1.
 
 ### [`src/strings.c`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/strings.c)
 ```c
@@ -204,7 +204,7 @@ side_quest(
 Add a quest as the last member of the `sSideQuests` struct.
 
 #### Existing strings
-If you are using an existing location in your game for your map strings, like the Cave of Origin, you can just use the strings listed in [`src/data/region_map/region_map_entries.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/data/region_map/region_map_entries.h), but you'll need to remove the `static` at the beginning of the line of you want to use. This applies to any of the strings here.
+If you are using an existing location in your game for your map strings, like the Cave of Origin, you can just use the strings listed in [`src/data/region_map/region_map_entries.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/data/region_map/region_map_entries.h), but you'll need to remove the `static` at the beginning of the line you want to use. This applies to any of the strings here.
 
 #### Sprites
 Quests display a sprite of your choice in the bottom left. You can choose between an item, an NPC (object), or a Pokémon.
@@ -348,7 +348,7 @@ static const struct SubQuest sSubQuests31[QUEST_INFINITY_SUB_COUNT] =
 	),
 };
 ```
-This new struct should sit above the sSideQuests struct. Each quest that has subquests needs its own struct to hold the data for its children subquests. In the declaration of the struct, you should be using the same number of quests that you previously defined. 
+This new struct should sit above the sSideQuests struct. Each quest that has subquests needs its struct to hold the data for its children's subquests. In the declaration of the struct, you should be using the same number of quests that you previously defined. 
 
 Regardless of their parent, **each subquest needs its own unique ID**. 
 
@@ -357,7 +357,7 @@ static const u8 sText_QuestMenu_Caught[] = _("Caught");
 static const u8 sText_QuestMenu_Found[] = _("Found");
 static const u8 sText_QuestMenu_Read[] = _("Read");
 ```
-The last member of the struct uses a string that is declared at the top of [`src/strings.c`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/strings.c). Each subquest can have their own unique label, much like sprites.
+The last member of the struct uses a string that is declared at the top of [`src/strings.c`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/src/strings.c). Each subquest can have its unique label, much like sprites.
 
 ```c
     side_quest(
@@ -390,7 +390,7 @@ Calling the function
 ```c
 QuestMenu_Init(0, <callback>)
 ```
-will open the Quest Menu. If the flag `FLAG_SYS_QUEST_MENU_GET` is set, the player will be able to access from the Start Menu.
+will open the Quest Menu. If the flag `FLAG_SYS_QUEST_MENU_GET` is set, the player will be able to access it from the Start Menu.
 
 ## Scripting Commands
 
@@ -403,7 +403,7 @@ openquestmenu
 ```c
 questmenu QUEST_MENU_OPEN 0
 ```
-Either of these will open the quest menu in game.
+Either of these will open the quest menu in-game.
 
 ### Set Start Menu Flag
 ![Demo of FLAG\_SYS\_QUEST\_MENU\_GET.](https://user-images.githubusercontent.com/77138753/178154605-20ef6c19-bb85-428c-9aff-d0bcb85b565f.png)
@@ -479,16 +479,16 @@ This can also be used for subquests.
 ```c
 questmenu QUEST_MENU_UNLOCK_QUEST QUEST_QUEST_INFINITY_STONES
 ```
-Set `QUEST_INFINITY_STONES`'s state to unlocked. There is no reason for this to ever be used, because it will happen automatically when applying any other state.
+Set `QUEST_INFINITY_STONES`'s state to unlocked. There is no reason for this to ever be used because it will happen automatically when applying to any other state.
 
 # Known Issues
 
 ## Object Fading 
-![Gif displaying the object fade bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)![Gif dispalying the object fade functionality in Unbound.](https://user-images.githubusercontent.com/77138753/178154611-2b20821a-3329-4df5-976b-6615e1a3098b.png)
+![Gif displaying the object fade bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)![Gif displaying the object fade functionality in Unbound.](https://user-images.githubusercontent.com/77138753/178154611-2b20821a-3329-4df5-976b-6615e1a3098b.png)
 
-Unbound's Quest Menu's has the object in the bottom left corner of the screen fade out when the player enters or leaves a subquest. This feature does not replicate that functionality.
+Unbound's Quest Menu has the object in the bottom left corner of the screen fade out when the player enters or leaves a subquest. This feature does not replicate that functionality.
 
-If you are able to help resolve this issue, please feel free to reach out!
+If you can help resolve this issue, please feel free to reach out!
 
 ## Artifacting / Palette Lag
 ![Gif displaying a visual artifacting bug.](https://user-images.githubusercontent.com/77138753/178154595-31230371-343f-45a1-9a99-0639edf64c77.png)![Gif displaying the object fade bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)!
@@ -499,32 +499,33 @@ When moving from a quest that displays an object to a quest that displays a non-
 
 Neither of these can be consistently reproduced, unfortunately.
 
-If you are able to help resolve this issue, please feel free to reach out!
+If you can help resolve this issue, please feel free to reach out!
 
 ## Background Image
 ![Skeli's FRLG style Quest Menu background.](https://user-images.githubusercontent.com/77138753/178154596-4140cee3-ecb1-4121-8beb-c72431344b65.png)
 
-Fans of Unbound will notice that this is not the same background that is used in Unbound. Skeli was unable to give permission for use of that background, but was kind enough to provide an alternative background to be used. 
+Fans of Unbound will notice that this is not the same background that is used in Unbound. Skeli was unable to permit for use of that background but was kind enough to provide an alternative background to be used. 
 
-This branch is using a variant with altered the colors, so that is text easier to read, but the original image is provided above. You are free to use either variant, as long as Skeli is credited.
+This branch is using a variant with altered colors, so that is text easier to read, but the original image is provided above. You are free to use either variant, as long as Skeli is credited.
 
 # Support
 If you have read all of the documentation here and still have questions, please [ask a good question](https://www.freecodecamp.org/news/how-to-ask-good-questions-as-a-developer-9f71ff809b63/) in the [pokeemerald](https://discord.gg/yG8zpMVr8x) channel of the pret Discord server. You can tag `psf#2983` and we will try to help if we can.
 
 # Donations
-If you got some use out of this feature, please considering donating. 
+If you got some use out of this feature, please consider donating. 
 We are currently not taking any donations, so please donate to some of our favorite charities.
 
 * [Centre for Effective Altruism USA Inc.](https://www.charitynavigator.org/ein/471988398)
 * [Doctors Without Borders, USA](https://www.charitynavigator.org/ein/133433452)
-* [JS](http://google.com)
+* [The Climate Reality Project](https://www.charitynavigator.org/ein/870745629)
+* [First Nations Development Institute](https://www.charitynavigator.org/ein/541254491)
 
 # Contributors 
 ## [Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)
 * Developed the original Unbound menu
 * Provided a variant of the current background
 * Provided an implementation of fading text
-* Suggested ways reduce size of quests on saveblock2
+* Suggested ways to reduce the size of quests on saveblock2
 
 ## [ghoulslash#3839](https://www.pokecommunity.com/member.php?u=581824)
 * [Developed the original Quest Menu](https://www.pokecommunity.com/showthread.php?t=434462)
@@ -533,12 +534,12 @@ We are currently not taking any donations, so please donate to some of our favor
 * Provided bitwise operation for removing quest status
 
 ## HN (PSF Developer)
-* A lot of these aren't written down because we meet in voice calls, but HN was absolutely instrumental in getting this working.
+* A lot of these aren't written down because we meet in voice calls, but HN was instrumental in getting this working.
 
 ## [Karathan#1337](https://github.com/SBird1337/)
 * Explained printing encoded strings via MgbaPrintf 
-* Suggested ways reduce size of quests on saveblock2
-* Suggested ways to allocate memory for prepend/append of the quest name
+* Suggested ways to reduce size of quests on saveblock2
+* Suggested ways to allocate memory for prepending/append of the quest name
 * Helped debug adding the UI background and palette
 
 ## [MCboy#0891](https://github.com/atasro2/pwaa1)
@@ -553,4 +554,4 @@ We are currently not taking any donations, so please donate to some of our favor
 
 ## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
-* Proof read this documentation
+* Proofread this documentation
