@@ -538,7 +538,7 @@ We are currently not taking any donations, so please donate to some of our favor
 
 ## [Karathan#1337](https://github.com/SBird1337/)
 * Explained printing encoded strings via MgbaPrintf 
-* Suggested ways to reduce size of quests on saveblock2
+* Suggested ways to reduce the size of quests on saveblock2
 * Suggested ways to allocate memory for prepending/append of the quest name
 * Helped debug adding the UI background and palette
 
