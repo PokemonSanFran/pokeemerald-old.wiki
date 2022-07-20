@@ -83,12 +83,22 @@ Favorite quests do not work when looking at subquests.
 # Installation
 These instructions assume that you can build [pokeemerald](https://github.com/pret/pokeemerald), have a basic understanding of C, and are familiar with using the in-game scripting language. If you do not, please watch the tutorials series from [Team Aqua's Hideout](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU).
 
+## git merge (recommended)
+
 From the root directory of your project, run the following commands in your terminal program of choice:
 
 ```bash
 git remote add psf https://github.com/PokemonSanFran/pokeemerald/ # This adds our team's pokeemerald branch as a remote repo.
 git pull psf unbound-quest-menu #This pulls in the unbound-quest-menu feature branch
 ```
+## Manual merge
+If your project is:
+* Too far behind pokeemerald
+* Using a different base (pokeemerald-expansion or pokefirered)
+* Some other reason that I can't think of
+
+You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/unbound-quest-menu/) as a guide. You will need to manually edit or create each of these files in your own project to properly recreate the feature.
+
 
 ## Warnings
 ### ghoulslash's menu
