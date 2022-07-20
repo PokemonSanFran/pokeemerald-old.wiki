@@ -555,3 +555,6 @@ We are currently not taking any donations, so please donate to some of our favor
 ## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
 * Proofread this documentation
+
+## Bugfixes
+* [Fixed bug where memory would not be appropriately allocated when the number of subquests being listed was greater than the total number of parent quests](https://github.com/PokemonSanFran/pokeemerald/commit/6f8422abf258d384d985c1080b07b95a93154758) (Discovered by [Lunos#4026](https://github.com/LOuroboros))
