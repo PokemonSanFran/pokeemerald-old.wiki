@@ -567,11 +567,10 @@ We are currently not taking any donations, so please donate to some of our favor
 * Proofread this documentation
 
 ## Changelog
+All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project somewhat adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-### [Jul 19 2022 (6f8422a)](https://github.com/PokemonSanFran/pokeemerald/commit/6f8422abf258d384d985c1080b07b95a93154758)
-* 🐛 Fixed bug where memory would not be appropriately allocated when the number of subquests being listed was greater than the total number of parent quests ([Lunos#4026](https://github.com/LOuroboros))
-
-### [Jul 20 2022 (953f0c)](https://github.com/PokemonSanFran/pokeemerald/commit/953f0ce7bcad317d43f23cbd2b5609961a06cdb9) 
-* 🐛 Number of items in the list was not being refreshed when entering a subquest, causing a visual issue when the number of subquests was greater than the number of previously shown quests ([Lunos#4026](https://github.com/LOuroboros))
-
-* 🐛 The function generating the list was not looking at all possible quests, causing some filters to appear empty after the previous fix was implemented
+### 1.0.1 (July 20 2022)
+#### Fixed
+* Memory would not be appropriately allocated when the number of subquests being listed was greater than the total number of parent quests ([Lunos#4026](https://github.com/LOuroboros)) · ([6f8422a](https://github.com/PokemonSanFran/pokeemerald/commit/6f8422abf258d384d985c1080b07b95a93154758))
+* Number of items in the list was not being refreshed when entering a subquest, causing a visual issue when the number of subquests was greater than the number of previously shown quests ([Lunos#4026](https://github.com/LOuroboros)) · ([953f0c](https://github.com/PokemonSanFran/pokeemerald/commit/953f0ce7bcad317d43f23cbd2b5609961a06cdb9))
+* The function generating the list was not looking at all possible quests, causing some filters to appear empty after the previous fix was implemented · ([953f0c](https://github.com/PokemonSanFran/pokeemerald/commit/953f0ce7bcad317d43f23cbd2b5609961a06cdb9))
