@@ -1,4 +1,4 @@
-![Quest Menu Banner]([![Unbound Quest Menu Header](https://user-images.githubusercontent.com/77138753/181390831-38777fa0-9e02-47a6-b205-847f3d777ee8.png)])
+![Unbound Quest Menu Header](https://user-images.githubusercontent.com/77138753/181390831-38777fa0-9e02-47a6-b205-847f3d777ee8.png)
 
 # Introduction
 ![Demo of all Quest menu features](https://user-images.githubusercontent.com/77138753/178155255-16fa5351-8707-4f80-902e-f74801505cc1.png)
