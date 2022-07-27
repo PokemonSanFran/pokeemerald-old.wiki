@@ -1,3 +1,5 @@
+![Quest Menu Banner](https://media.discordapp.net/attachments/998775968896385165/1001959087136833736/Unbound_Quest_Menu.png)
+
 # Introduction
 ![Demo of all Quest menu features](https://user-images.githubusercontent.com/77138753/178155255-16fa5351-8707-4f80-902e-f74801505cc1.png)
 
@@ -565,6 +567,9 @@ We are currently not taking any donations, so please donate to some of our favor
 ## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
 * Proofread this documentation
+
+## [Raymie Humbert](https://twitter.com/raymieX)
+* Designed the banner header
 
 ## Changelog
 All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project somewhat adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
