@@ -299,65 +299,65 @@ You will also need to define them in the header file.
 ```c
 static const struct SubQuest sSubQuests31[QUEST_INFINITY_SUB_COUNT] =
 {
-	sub_quest(
-	      30,
+    sub_quest(
+          30,
           gText_SideQuest31_SubName1,
           gText_SideQuest31_SubDesc1,
           gText_SideQuest31_SubMap1,
           SPECIES_PORYGON2,
-	      PKMN,
-	      sText_QuestMenu_Caught
-	),
+          PKMN,
+          sText_QuestMenu_Caught
+    ),
 
-	sub_quest(
-	      31,
-	      gText_SideQuest31_SubName2,
-	      gText_SideQuest31_SubDesc2,
-	      gText_SideQuest31_SubMap2,
+    sub_quest(
+          31,
+          gText_SideQuest31_SubName2,
+          gText_SideQuest31_SubDesc2,
+          gText_SideQuest31_SubMap2,
           SPECIES_URSARING,
           PKMN,
-	      sText_QuestMenu_Caught
-	),
+          sText_QuestMenu_Caught
+    ),
 
-	sub_quest(
-	      32,
-	      gText_SideQuest31_SubName3,
-	      gText_SideQuest31_SubDesc3,
-	      gText_SideQuest31_SubMap3,
+    sub_quest(
+          32,
+          gText_SideQuest31_SubName3,
+          gText_SideQuest31_SubDesc3,
+          gText_SideQuest31_SubMap3,
           OBJ_EVENT_GFX_HEX_MANIAC,
-	      OBJECT,
-	      sText_QuestMenu_Found
-	),
+          OBJECT,
+          sText_QuestMenu_Found
+    ),
 
-	sub_quest(
-	      33,
-	      gText_SideQuest31_SubName4,
-	      gText_SideQuest31_SubDesc4,
-	      gText_SideQuest31_SubMap4,
+    sub_quest(
+          33,
+          gText_SideQuest31_SubName4,
+          gText_SideQuest31_SubDesc4,
+          gText_SideQuest31_SubMap4,
           ITEM_PETAYA_BERRY,
           ITEM,
-	      sText_QuestMenu_Found
-	),
+          sText_QuestMenu_Found
+    ),
 
-	sub_quest(
-	      34,
-	      gText_SideQuest31_SubName5,
-	      gText_SideQuest31_SubDesc5,
-	      gText_SideQuest31_SubMap5,
+    sub_quest(
+          34,
+          gText_SideQuest31_SubName5,
+          gText_SideQuest31_SubDesc5,
+          gText_SideQuest31_SubMap5,
           ITEM_GUARD_SPEC,
           ITEM,
-	      sText_QuestMenu_Read
-	),
+          sText_QuestMenu_Read
+    ),
 
-	sub_quest(
-	      35,
-	      gText_SideQuest31_SubName6,
-	      gText_SideQuest31_SubDesc6,
-	      gText_SideQuest31_SubMap6,
+    sub_quest(
+          35,
+          gText_SideQuest31_SubName6,
+          gText_SideQuest31_SubDesc6,
+          gText_SideQuest31_SubMap6,
           OBJ_EVENT_GFX_SWIMMER_M,
           OBJECT,
-	      sText_QuestMenu_Read
-	),
+          sText_QuestMenu_Read
+    ),
 };
 ```
 This new struct should sit above the sSideQuests struct. Each quest that has subquests needs its struct to hold the data for its children's subquests. In the declaration of the struct, you should be using the same number of quests that you previously defined. 
@@ -384,15 +384,6 @@ The last member of the struct uses a string that is declared at the top of [`src
 ),
 ```
 If you are adding subquests to a quest that previously did not have them, you will need to edit the last two members of that element to properly assign the children to the parent _and_ declare the correct number of subquests.
-
-### [`include/quests.h`](https://github.com/PokemonSanFran/pokeemerald/tree/unbound-quest-menu/include/quests.h)
-```c
-extern const struct SubQuest gSubQuests1[QUEST_1_SUB_COUNT];
-extern const struct SubQuest gSubQuests2[QUEST_2_SUB_COUNT];
-extern const struct SubQuest gSubQuests31[QUEST_INFINITY_SUB_COUNT];
-extern const struct SideQuest gSideQuests[QUEST_COUNT];
-```
-And finally, make sure your new subquest struct is defined in the file's header.
 
 #### Sprites
 Sprites work the same way for subquests as they do for main quests.
@@ -439,6 +430,19 @@ openquestmenu
 ```
 Set `QUEST_INFINITY_STONES`'s state to active, `SUB_QUEST_3` of `QUEST_INFINITY_STONES` to Complete, `QUEST_1`'s state to Reward, and `QUEST_2`'s state to Complete, and then open the menu.
 
+### Announce State Change
+![Demo of startquest / completequest functionality.](https://user-images.githubusercontent.com/77138753/183271050-5bf514bb-8304-4b29-88fa-5df70ae4f78a.png)
+
+```c
+openquestmenu
+startquest QUEST_INFINITY_STONES
+openquestmenu
+completequest QUEST_INFINITY_STONES
+openquestmenu
+end
+```
+Open the quest menu, set `QUEST_INFINITY_STONES`'s state to active & announce the player of this change. Open the quest menu, set `QUEST_INFINITY_STONES`'s state to complete & announce this change, open the quest menu. These do not exist for quest states, but can easily be added.
+
 ### Check State
 ![Demo of CHECK\_STATE functionality.](https://user-images.githubusercontent.com/77138753/178154600-a862c949-ffa9-4e6c-b0d4-930db20bc096.png)
 
@@ -454,9 +458,64 @@ CelebrateEndgame::
     special DoDomeConfetti
     return
 ```
-If `QUEST_INFINITY_STONES` is completed,`gSpecialVar_Result` / `VAR_RESULT` will return true. If not, will return false. This also works for `QUEST_MENU_CHECK_ACTIVE`, and `QUEST_MENU_CHECK_REWARD`.
+If `QUEST_INFINITY_STONES` is completed,`gSpecialVar_Result` / `VAR_RESULT` will return true. If not, will return false. This also works for `QUEST_MENU_CHECK_INACTIVE`, `QUEST_MENU_CHECK_ACTIVE`, and `QUEST_MENU_CHECK_REWARD`.
 
 In this example, set `QUEST_INFINITY_STONES`'s state to complete, check to see if `QUEST_INFINITY_STONES` has the complete state, and if so, shower confetti.
+
+#### Extra Macros
+This branch also comes with a series of macros to provide similar functionality, but with shortcuts for easier scripting. They are as follows:
+
+* `returnqueststate`
+
+* `goto_if_quest_inactive`
+* `goto_if_quest_active`
+* `goto_if_quest_reward`
+* `goto_if_quest_complete`
+
+* `goto_if_quest_not_inactive`
+* `goto_if_quest_not_active`
+* `goto_if_quest_not_reward`
+* `goto_if_quest_not_complete`
+
+* `call_if_quest_inactive`
+* `call_if_quest_active`
+* `call_if_quest_reward`
+* `call_if_quest_complete`
+
+* `call_if_quest_not_inactive`
+* `call_if_quest_not_active`
+* `call_if_quest_not_reward`
+* `call_if_quest_not_complete`
+
+The above example can be performed in a number of different ways using these macros.
+
+```c
+    questmenu QUEST_MENU_COMPLETE_QUEST QUEST_INFINITY_STONES
+    goto_if_quest_complete QUEST_INFINITY_STONES, CelebrateEndgame
+```
+
+```c
+    questmenu QUEST_MENU_COMPLETE_QUEST QUEST_INFINITY_STONES
+    goto_if_quest_not_reward QUEST_INFINITY_STONES, CelebrateEndgame
+```
+
+```c
+    questmenu QUEST_MENU_COMPLETE_QUEST QUEST_INFINITY_STONES
+    call_if_quest_not_reward QUEST_INFINITY_STONES, CelebrateEndgame
+```
+
+```c
+    // This is written in poryscript.
+    questmenu(QUEST_MENU_COMPLETE_QUEST,QUEST_INFINITY_STONES)
+    returnqueststate(QUEST_INFINITY_STONES)
+
+    switch(var(VAR_RESULT)){
+        case FLAG_GET_ACTIVE: 
+            goto(DoSomethingElse)
+        case FLAG_GET_REWARD:
+                goto(CelebrateEndgame)
+    }
+```
 
 #### Check Subquest State 
 
@@ -502,14 +561,10 @@ Unbound's Quest Menu has the object in the bottom left corner of the screen fade
 
 If you can help resolve this issue, please feel free to reach out!
 
-## Artifacting / Palette Lag
-![Gif displaying a visual artifacting bug.](https://user-images.githubusercontent.com/77138753/178154595-31230371-343f-45a1-9a99-0639edf64c77.png)![Gif displaying the object fade bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)!
+## Artifacting 
+![Gif displaying the artifacting bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)
 
-When moving from item to item, the palette of the old item will occasionally lag, before correcting itself.
-
-When moving from a quest that displays an object to a quest that displays a non-object, a strange artifact will appear on the screen for a frame or two.
-
-Neither of these can be consistently reproduced, unfortunately.
+When moving from a quest that displays an object to a quest that displays a non-object, a strange artifact will appear on the screen for a frame or two. This cannot be consistently reproduced, unfortunately.
 
 If you can help resolve this issue, please feel free to reach out!
 
@@ -571,11 +626,33 @@ We are currently not taking any donations, so please donate to some of our favor
 ## [Raymie Humbert](https://twitter.com/raymieX)
 * Designed the banner header
 
-## Changelog
-All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project somewhat adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+# CHANGELOG 
+All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-### 1.0.1 (July 20 2022)
-#### Fixed
+## Unreleased
+
+* Subquests structs (`sSubQuests1`, `sSubQuests2`) have been merged into a singular struct, and the assignment of subquests to parent quests is now done with the definition of struct elements in `sSideQuests`. ([MeekRhino#2126](https://github.com/meekrhino))
+* Magic numbers for subquest ids have been replaced with constants that are relative to the parent quest, allowing for easier addition and removal of subquests. It will no longer be required to renumber every quest to accommodate new or old ones. ([MeekRhino#2126](https://github.com/meekrhino))
+* Constants are used for identifying members of the `sSideQuests` struct, making it easier to identify individual quests. ([MeekRhino#2126](https://github.com/meekrhino))
+* `QuestMenu_GetSetSubquestState` and `subquestmenu` no longer take the ID of the parent quest, and will now only function using the specific ID  of the subquest. Each subquest can be accessed via an assigned constant, cutting down on the amount of code and memorization required to call subquests.
+
+## [1.1.0] - 2022-08-06
+### Added
+* Added a pair of macros for the announcement of starting and ending quests. This will make it easier for players to understand the consequences of their actions and provide tighter testing feedback loops for developers. ([Lunos#4026](https://github.com/LOuroboros)) · ([1fc614](https://github.com/PokemonSanFran/pokeemerald/commit/1fc61458afe50101e5757d2e2f00f207099e8fe9))
+* Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to more easily perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([4efe98](https://github.com/PokemonSanFran/pokeemerald/commit/4efe983318129a4ffb9939535ad3dc911742a857))
+* Added a script command which looks at a quest and returns a value corresponding to the quest's state. This was designed to be used with [poryscript's switch statement](https://github.com/huderlem/poryscript/blob/master/README.md#switch-statement) and will allow developers to more easily perform more complex scripts based on quest state. · ([bc11de](https://github.com/PokemonSanFran/pokeemerald/commit/bc11de0bd8590d3804b1b3868c81dea7dfddf6ac))
+
+### Removed
+* Removed `enum SubQuestTypes`, `gSubQuests1`, `gSubQuests2`, and `gSideQuests` from `include/quests.h`. These are old declarations from an unreleased version. ([MeekRhino#2126](https://github.com/meekrhino)) · ([f9359f](https://github.com/PokemonSanFran/pokeemerald/commit/f9359fee25acabf380d62fe3f6c47e910297720f))
+
+### Fixed
+* Fixed the Palette Lag issue by freeing the sprite but not the palette until the next item in the list is loaded. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([d5d62b](https://github.com/PokemonSanFran/pokeemerald/commit/d5d62b8d46e520896d4f7d0813757be9d633b7e0))
+* Fixed the spacing between the parent quest title and the A Button to be more closely aligned with Unbound's Quest Menu. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([366ed4](https://github.com/PokemonSanFran/pokeemerald/commit/366ed42e07c14976f19cfbac8cb2a4251e43b44d))
+* Fixed the labeling of `FLAG_UNUSED_0x264`. ([HunarPG#2786](https://github.com/HunarPG/)) · ([0cfcff](https://github.com/PokemonSanFran/pokeemerald/commit/0cfcff1b9727fe51d0b0dc05bdb634cbd7e94bc7))
+* Restored correct version of tools/mid2agb/agb.cpp. ([HunarPG#2786](https://github.com/HunarPG/)) · ([65337d](https://github.com/PokemonSanFran/pokeemerald/commit/65337d0984aa15d653ada2991d42d1f69c4eda8f))
+
+## [1.0.1] - 2022-07-20
+### Fixed
 * Memory would not be appropriately allocated when the number of subquests being listed was greater than the total number of parent quests ([Lunos#4026](https://github.com/LOuroboros)) · ([6f8422a](https://github.com/PokemonSanFran/pokeemerald/commit/6f8422abf258d384d985c1080b07b95a93154758))
 * Number of items in the list was not being refreshed when entering a subquest, causing a visual issue when the number of subquests was greater than the number of previously shown quests ([Lunos#4026](https://github.com/LOuroboros)) · ([953f0c](https://github.com/PokemonSanFran/pokeemerald/commit/953f0ce7bcad317d43f23cbd2b5609961a06cdb9))
 * The function generating the list was not looking at all possible quests, causing some filters to appear empty after the previous fix was implemented · ([953f0c](https://github.com/PokemonSanFran/pokeemerald/commit/953f0ce7bcad317d43f23cbd2b5609961a06cdb9))
