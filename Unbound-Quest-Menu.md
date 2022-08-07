@@ -636,20 +636,24 @@ All changes to this project will be documented in this section. The format is ba
 * Constants are used for identifying members of the `sSideQuests` struct, making it easier to identify individual quests. ([MeekRhino#2126](https://github.com/meekrhino))
 * `QuestMenu_GetSetSubquestState` and `subquestmenu` no longer take the ID of the parent quest, and will now only function using the specific ID  of the subquest. Each subquest can be accessed via an assigned constant, cutting down on the amount of code and memorization required to call subquests.
 
+## [1.1.1] - 2022-08-07
+### Fixed
+* Removed the changes from pret's master. There was a rebase on the last set of commits that did not go as intended, and this wasn't noticed until several hours later. This will, unfortunately, mess up the history of the people that pulled in the 11-hour window. My sincerest apologies about that. ([Lunos#4026](https://github.com/LOuroboros))
+
 ## [1.1.0] - 2022-08-06
 ### Added
-* Added a pair of macros for the announcement of starting and ending quests. This will make it easier for players to understand the consequences of their actions and provide tighter testing feedback loops for developers. ([Lunos#4026](https://github.com/LOuroboros)) · ([1fc614](https://github.com/PokemonSanFran/pokeemerald/commit/1fc61458afe50101e5757d2e2f00f207099e8fe9))
-* Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to more easily perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([4efe98](https://github.com/PokemonSanFran/pokeemerald/commit/4efe983318129a4ffb9939535ad3dc911742a857))
-* Added a script command which looks at a quest and returns a value corresponding to the quest's state. This was designed to be used with [poryscript's switch statement](https://github.com/huderlem/poryscript/blob/master/README.md#switch-statement) and will allow developers to more easily perform more complex scripts based on quest state. · ([bc11de](https://github.com/PokemonSanFran/pokeemerald/commit/bc11de0bd8590d3804b1b3868c81dea7dfddf6ac))
+* Added a pair of macros for the announcement of starting and ending quests. This will make it easier for players to understand the consequences of their actions and provide tighter testing feedback loops for developers. ([Lunos#4026](https://github.com/LOuroboros)) · ([c3c06d5](https://github.com/PokemonSanFran/pokeemerald/commit/c3c06d52221b7ec883bf4e0442831673412d975a))
+* Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to more easily perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([7b6f345](https://github.com/PokemonSanFran/pokeemerald/commit/7b6f34510f10f508d6f0e42c0a21f82877d489c7))
+* Added a script command which looks at a quest and returns a value corresponding to the quest's state. This was designed to be used with [poryscript's switch statement](https://github.com/huderlem/poryscript/blob/master/README.md#switch-statement) and will allow developers to more easily perform more complex scripts based on quest state. · ([d91a61d](https://github.com/PokemonSanFran/pokeemerald/commit/d91a61d87183b6920216a567d61a9d6e9cb1069b))
 
 ### Removed
-* Removed `enum SubQuestTypes`, `gSubQuests1`, `gSubQuests2`, and `gSideQuests` from `include/quests.h`. These are old declarations from an unreleased version. ([MeekRhino#2126](https://github.com/meekrhino)) · ([f9359f](https://github.com/PokemonSanFran/pokeemerald/commit/f9359fee25acabf380d62fe3f6c47e910297720f))
+* Removed `enum SubQuestTypes`, `gSubQuests1`, `gSubQuests2`, and `gSideQuests` from `include/quests.h`. These are old declarations from an unreleased version. ([MeekRhino#2126](https://github.com/meekrhino)) · ([0867a51](https://github.com/PokemonSanFran/pokeemerald/commit/0867a51cb231dbdfae6da0f067984bf08d72c7bb))
 
 ### Fixed
-* Fixed the Palette Lag issue by freeing the sprite but not the palette until the next item in the list is loaded. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([d5d62b](https://github.com/PokemonSanFran/pokeemerald/commit/d5d62b8d46e520896d4f7d0813757be9d633b7e0))
-* Fixed the spacing between the parent quest title and the A Button to be more closely aligned with Unbound's Quest Menu. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([366ed4](https://github.com/PokemonSanFran/pokeemerald/commit/366ed42e07c14976f19cfbac8cb2a4251e43b44d))
-* Fixed the labeling of `FLAG_UNUSED_0x264`. ([HunarPG#2786](https://github.com/HunarPG/)) · ([0cfcff](https://github.com/PokemonSanFran/pokeemerald/commit/0cfcff1b9727fe51d0b0dc05bdb634cbd7e94bc7))
-* Restored correct version of tools/mid2agb/agb.cpp. ([HunarPG#2786](https://github.com/HunarPG/)) · ([65337d](https://github.com/PokemonSanFran/pokeemerald/commit/65337d0984aa15d653ada2991d42d1f69c4eda8f))
+* Fixed the Palette Lag issue by freeing the sprite but not the palette until the next item in the list is loaded. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([b1a2b77](https://github.com/PokemonSanFran/pokeemerald/commit/b1a2b77cee8ce32efe8a953566e95838788cda10))
+* Fixed the spacing between the parent quest title and the A Button to be more closely aligned with Unbound's Quest Menu. ([Skeli#3917](https://www.youtube.com/channel/UCRIShSkz-VJWqQT83KQlNjg)) · ([147df39](https://github.com/PokemonSanFran/pokeemerald/commit/147df390250eb539af434b82897e3b97490e2ebe))
+* Fixed the labeling of `FLAG_UNUSED_0x264`. ([HunarPG#2786](https://github.com/HunarPG/)) · ([4bf0509](https://github.com/PokemonSanFran/pokeemerald/commit/4bf05097a25c96b5b647d8fcad69dda4a3900ee7))
+* Restored correct version of tools/mid2agb/agb.cpp. ([HunarPG#2786](https://github.com/HunarPG/)) · ([2ee6a3e](https://github.com/PokemonSanFran/pokeemerald/commit/2ee6a3e8a7070ef017def323e86dad73bb75b85e))
 
 ## [1.0.1] - 2022-07-20
 ### Fixed
