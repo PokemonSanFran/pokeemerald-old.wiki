@@ -505,16 +505,12 @@ The above example can be performed in a number of different ways using these mac
 ```
 
 ```c
-    // This is written in poryscript.
-    questmenu(QUEST_MENU_COMPLETE_QUEST,QUEST_INFINITY_STONES)
-    returnqueststate(QUEST_INFINITY_STONES)
+    questmenu QUEST_MENU_COMPLETE_QUEST,QUEST_INFINITY_STONES
+    returnqueststate QUEST_INFINITY_STONES
 
-    switch(var(VAR_RESULT)){
-        case FLAG_GET_ACTIVE: 
-            goto(DoSomethingElse)
-        case FLAG_GET_REWARD:
-                goto(CelebrateEndgame)
-    }
+    switch VAR_RESULT
+	case FLAG_GET_ACTIVE, DoSomethingElse
+	case FLAG_GET_REWARD, CelebrateEndgame
 ```
 
 #### Check Subquest State 
@@ -644,7 +640,7 @@ All changes to this project will be documented in this section. The format is ba
 ### Added
 * Added a pair of macros for the announcement of starting and ending quests. This will make it easier for players to understand the consequences of their actions and provide tighter testing feedback loops for developers. ([Lunos#4026](https://github.com/LOuroboros)) · ([c3c06d5](https://github.com/PokemonSanFran/pokeemerald/commit/c3c06d52221b7ec883bf4e0442831673412d975a))
 * Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to more easily perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([7b6f345](https://github.com/PokemonSanFran/pokeemerald/commit/7b6f34510f10f508d6f0e42c0a21f82877d489c7))
-* Added a script command which looks at a quest and returns a value corresponding to the quest's state. This was designed to be used with [poryscript's switch statement](https://github.com/huderlem/poryscript/blob/master/README.md#switch-statement) and will allow developers to more easily perform more complex scripts based on quest state. · ([d91a61d](https://github.com/PokemonSanFran/pokeemerald/commit/d91a61d87183b6920216a567d61a9d6e9cb1069b))
+* Added a script command which looks at a quest and returns a value corresponding to the quest's state. This will allow developers to more easily perform more complex scripts based on quest state. · ([d91a61d](https://github.com/PokemonSanFran/pokeemerald/commit/d91a61d87183b6920216a567d61a9d6e9cb1069b))
 
 ### Removed
 * Removed `enum SubQuestTypes`, `gSubQuests1`, `gSubQuests2`, and `gSideQuests` from `include/quests.h`. These are old declarations from an unreleased version. ([MeekRhino#2126](https://github.com/meekrhino)) · ([0867a51](https://github.com/PokemonSanFran/pokeemerald/commit/0867a51cb231dbdfae6da0f067984bf08d72c7bb))
