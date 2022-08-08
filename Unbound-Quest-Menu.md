@@ -509,8 +509,12 @@ The above example can be performed in a number of different ways using these mac
     returnqueststate QUEST_INFINITY_STONES
 
     switch VAR_RESULT
-	case FLAG_GET_ACTIVE, DoSomethingElse
-	case FLAG_GET_REWARD, CelebrateEndgame
+	case 3, DoSomethingElse
+	case 4, CelebrateEndgame
+    //case 1: inactive state
+    //case 2: active state
+    //case 3: reward state
+    //case 4: complete state
 ```
 
 #### Check Subquest State 
