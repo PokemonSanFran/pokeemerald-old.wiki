@@ -1,9 +1,9 @@
-![Continue After Loss Header]( )
+![Continue After Loss Header](https://i.imgur.com/ABSRibt.gif)
 
 # Introduction
 ![Continue after loss functionality versus regular functionality demo](https://user-images.githubusercontent.com/77138753/184555546-96872bb1-d5e0-49f0-bc78-77fe16f41a67.png)
 
-In many video games, it is common to have a foe that you simply cannot defeat. In Emerald, when your character whites out, you are normally transported back to the last heal location you used. This modification will allow you to continue the game, and is desgined primarily for use in cutscenes.
+In many video games, it is common to have a foe that you simply cannot defeat. In Emerald, when your character whites out, you are normally transported back to the last heal location you used. This modification will allow you to continue the game and is designed primarily for use in cutscenes.
 
 **Thank you very much** to Jaizu who both contributed to this modification. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Continue-After-Loss/#contributions)
 
@@ -24,11 +24,19 @@ If your project is:
 * Using a different base (pokeemerald-expansion or pokefirered)
 * Some other reason that I can't think of
 
-You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/continue-after-loss/) as a guide. You will need to manually edit or create each of these files in your own project to properly recreate the feature.
+You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/continue-after-loss/) as a guide. You will need to manually edit or create each of these files in your own project to recreate the feature properly.
 
 ## Warnings
 ### No Intro
 This functions exactly the same as Emerald's `trainerbattle_no_intro` macro - it does not take an introduction string, expects the developer to handle script execution directly after the battle, and does not handle trainer flags and match call registration in the same way as normal usage of `trainerbattle_single`.
+
+### Heal Party
+If the player does lose the battle as planned, their party still be knocked out. The player will need to be healed before their next encounter. One example fix is to use
+```c
+special HealPlayerParty
+```
+directly after the use of `trainerbattle_continue_after_lose`.
+
 
 ## Usage & Scripting Commands
 
@@ -82,7 +90,7 @@ All changes to this project will be documented in this section. The format is ba
 
 ## Unreleased
 
-* New functionality will be added to allow normal usage of `trainerbattle` but with a special parameter to indicate a "scripted loss". This will allow for more versatile use of this functionality outside of specific cutscenes. This work has not been started and has estiamated start time or completion date.
+* New functionality will be added to allow normal usage of `trainerbattle` but with a particular parameter to indicate a "scripted loss". This will allow more versatile use of this functionality outside of specific cutscenes. This work has not been started and has estiamated start time or completion date.
 
 ## [1.0.1] - 2022-08-14
 ### Fixed
