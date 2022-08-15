@@ -1,5 +1,7 @@
 ![Continue After Loss Header](https://i.imgur.com/ABSRibt.gif)
 
+# do not download this yet. it is not ready for use.
+
 # Introduction
 ![Continue after loss functionality versus regular functionality demo](https://user-images.githubusercontent.com/77138753/184555546-96872bb1-d5e0-49f0-bc78-77fe16f41a67.png)
 
@@ -8,6 +10,7 @@ In many video games, it is common to have a foe that you simply cannot defeat. I
 **Thank you very much** to Jaizu who both contributed to this modification. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Continue-After-Loss/#contributions)
 
 # Installation
+# do not download this yet. it is not ready for use.
 These instructions assume that you can build [pokeemerald](https://github.com/pret/pokeemerald), have a basic understanding of C, and are familiar with using the in-game scripting language. If you do not, please watch the tutorials series from [Team Aqua's Hideout](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU).
 
 ## git merge (recommended)
