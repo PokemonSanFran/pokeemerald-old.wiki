@@ -122,7 +122,7 @@ If you got some use out of this feature, please consider donating.
 # Contributors 
 ## [JaizuFangaming#2172](https://jaizu.moe/)
 * Originally suggested the modification of `CB2_EndTrainerBattle`
-* Provided improvements seen in [v1.1.1](https://github.com/PokemonSanFran/pokeemerald/wiki/Continue-After-Loss/#111---2022-08-15)
+* Provided improvements seen in [v1.1.1](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss#111---2022-08-15)
 
 # CHANGELOG 
 All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
