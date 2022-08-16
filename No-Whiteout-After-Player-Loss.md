@@ -7,7 +7,7 @@
 
 In many video games, it is common to have a foe that you simply cannot defeat. In Emerald, when your character whites out, you are normally transported back to the last heal location you used. This modification will allow you to continue the game and is designed primarily for use in cutscenes.
 
-**Thank you very much** to Jaizu who contributed to this modification. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Continue-After-Loss/#contributors)
+**Thank you very much** to Jaizu who contributed to this modification. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss#contributors)
 
 # Installation
 # do not download this yet. it is not ready for use.
