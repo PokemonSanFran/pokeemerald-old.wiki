@@ -1,16 +1,13 @@
 ![No Whiteout After Player Loss](https://i.imgur.com/ABSRibt.gif)
 
-# do not download this yet. it is not ready for use.
-
 # Introduction
 ![No whiteout functionality versus regular functionality demo](https://user-images.githubusercontent.com/77138753/184756042-67682568-822d-4941-ba59-5e35f6d5cfe0.png)
 
-In many video games, it is common to have a foe that you simply cannot defeat. In Emerald, when your character whites out, you are normally transported back to the last heal location you used. This modification will allow you to continue the game and is designed primarily for use in cutscenes.
+In many video games, it is common to have a foe that you simply cannot defeat. In Emerald, when your character whites out, you are normally transported back to the last heal location you used. This modification will allow the player to continue after losing and is designed primarily for use in cutscenes and special events.
 
 **Thank you very much** to Jaizu who contributed to this modification. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss#contributors)
 
 # Installation
-# do not download this yet. it is not ready for use.
 These instructions assume that you can build [pokeemerald](https://github.com/pret/pokeemerald), have a basic understanding of C, and are familiar with using the in-game scripting language. If you do not, please watch the tutorials series from [Team Aqua's Hideout](https://youtube.com/playlist?list=PLLNv9Lq6kDmTIYfN5NvgQRvfOHTOXl0uU).
 
 ## git merge (recommended)
@@ -19,7 +16,7 @@ From the root directory of your project, run the following commands in your term
 
 ```bash
 git remote add psf https://github.com/PokemonSanFran/pokeemerald/ # This adds our team's pokeemerald branch as a remote repo.
-git pull psf continue-after-loss #This pulls in the continue-after-loss feature branch
+git pull psf no-whiteout #This pulls in the no-whiteout feature branch
 ```
 ## Manual merge
 If your project is:
@@ -27,7 +24,7 @@ If your project is:
 * Using a different base (pokeemerald-expansion or pokefirered)
 * Some other reason that I can't think of
 
-You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/master...continue-after-loss) as a guide. You will need to manually edit or create each of these files in your own project to recreate the feature properly.
+You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/master...no-whiteout) as a guide. You will need to manually edit or create each of these files in your own project to recreate the feature properly.
 
 ## Warnings
 ### Heal Party
@@ -136,8 +133,8 @@ All changes to this project will be documented in this section. The format is ba
 
 ## [1.1.1] - 2022-08-15
 ### Added
-* "{PLAYER} lost the battle!" is now printed instead of "{PLAYER} whited out!}".· ([69beebc](https://github.com/PokemonSanFran/pokeemerald/commit/69beebcfadcc7cf7c49be3dfee2501341459a0f5))
-* `trainerbattle_no_whiteout_continue_script` can now be used as well. This takes intro text and an explicit event script to be executed post battle.· ([69beebc](https://github.com/PokemonSanFran/pokeemerald/commit/69beebcfadcc7cf7c49be3dfee2501341459a0f5))
+* "{PLAYER} lost the battle!" is now printed instead of "{PLAYER} whited out!}" · ([050b47b](https://github.com/PokemonSanFran/pokeemerald/commit/050b47b411293bb7842edd4323e263963b9c517a))
+* `trainerbattle_no_whiteout_continue_script` can now be used as well. This takes intro text and an explicit event script to be executed post battle · ([050b47b](https://github.com/PokemonSanFran/pokeemerald/commit/050b47b411293bb7842edd4323e263963b9c517a))
 
 ## [1.0.1] - 2022-08-14
 ### Fixed
