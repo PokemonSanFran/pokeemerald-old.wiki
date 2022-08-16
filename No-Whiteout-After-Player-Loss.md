@@ -19,7 +19,7 @@ From the root directory of your project, run the following commands in your term
 
 ```bash
 git remote add psf https://github.com/PokemonSanFran/pokeemerald/ # This adds our team's pokeemerald branch as a remote repo.
-git pull psf No-Whiteout-After-Player-Loss #This pulls in the No-Whiteout-After-Player-Loss feature branch
+git pull psf continue-after-loss #This pulls in the continue-after-loss feature branch
 ```
 ## Manual merge
 If your project is:
@@ -27,7 +27,7 @@ If your project is:
 * Using a different base (pokeemerald-expansion or pokefirered)
 * Some other reason that I can't think of
 
-You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/No-Whiteout-After-Player-Loss/) as a guide. You will need to manually edit or create each of these files in your own project to recreate the feature properly.
+You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/master...continue-after-loss) as a guide. You will need to manually edit or create each of these files in your own project to recreate the feature properly.
 
 ## Warnings
 ### Heal Party
