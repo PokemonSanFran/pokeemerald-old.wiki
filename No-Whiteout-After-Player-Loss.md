@@ -1,4 +1,4 @@
-![No Whiteout After Player Loss](https://i.imgur.com/ABSRibt.gif)
+![No Whiteout After Player Loss](https://user-images.githubusercontent.com/77138753/184964171-5c1516be-d471-42e7-b872-89af2ae8ae2b.png)
 
 # Introduction
 ![No whiteout functionality versus regular functionality demo](https://user-images.githubusercontent.com/77138753/184756042-67682568-822d-4941-ba59-5e35f6d5cfe0.png)
