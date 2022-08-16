@@ -136,8 +136,8 @@ All changes to this project will be documented in this section. The format is ba
 
 ## [1.1.1] - 2022-08-15
 ### Added
-* "{PLAYER} lost the battle!" is now printed instead of "{PLAYER} whited out!}".
-* `trainerbattle_no_whiteout_continue_script` can now be used as well. This takes intro text and an explicit event script to be executed post battle.
+* "{PLAYER} lost the battle!" is now printed instead of "{PLAYER} whited out!}".· ([69beebc](https://github.com/PokemonSanFran/pokeemerald/commit/69beebcfadcc7cf7c49be3dfee2501341459a0f5))
+* `trainerbattle_no_whiteout_continue_script` can now be used as well. This takes intro text and an explicit event script to be executed post battle.· ([69beebc](https://github.com/PokemonSanFran/pokeemerald/commit/69beebcfadcc7cf7c49be3dfee2501341459a0f5))
 
 ## [1.0.1] - 2022-08-14
 ### Fixed
