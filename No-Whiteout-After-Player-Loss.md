@@ -121,7 +121,7 @@ If you got some use out of this feature, please consider donating.
 
 # Contributors 
 ## [JaizuFangaming#2172](https://jaizu.moe/)
-* Originally suggested the modification of [`CB2_EndTrainerBattle`](https://discord.com/channels/442462691542695948/442465020291317760/867347113477406740)
+* Originally [suggested](https://discord.com/channels/442462691542695948/442465020291317760/867347113477406740) the modification of [`CB2_EndTrainerBattle`](https://github.com/pret/pokeemerald/blob/26734d80f30620110aa771367ad62640b12d15aa/src/battle_setup.c#L1326)
 * Provided improvements seen in [v1.1.1](https://github.com/PokemonSanFran/pokeemerald/wiki/No-Whiteout-After-Player-Loss#111---2022-08-15)
 
 # CHANGELOG 
