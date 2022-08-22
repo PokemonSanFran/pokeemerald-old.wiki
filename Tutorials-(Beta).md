@@ -18,8 +18,7 @@ Tutorials may use diff syntax to show edits:
 If you create a new tutorial, please test it in vanilla pokeemerald before posting it for public usage. If you are looking to add your tutorial to this table, just add a new row at the bottom with a link to your tutorial, which can be linked from anywhere. (The pokeemerald wiki is preferred but forum posts such as PokéCommunity are totally fine.)
 
 # Tutorials
-
-Title | <span title='⭐: Simply removing and adding very specific line OR pulling in a feature branch. ⭐⭐: Require a little more understanding, tutorial does not explicitly state lines to add or remove. ⭐⭐⭐: Anything harder than Intermediate'>Difficulty</span> | <span title='What generation was this feature originally in?'>Generation</span> | <span title='This is fixing a bug in vanilla Emerald'>Bugfix</span> | <span title='This makes changes to the user interface of the menu. Menus, dropdowns, options, selections, etc.'>UI</span> | <span title='Anything involving items'>Items</span> | <span title='Adds or changes a script functionality'>Scripting</span> | <span title='Changes or edits anything regarding the overworld'>Overworld</span> | <span title='Changes the look, feel, or display of something. Has no bearing aside from visual.'>Graphics</span> | <span title='Battling, stats, attacks, and anything else in between'>Battle</span> | <span title='deals with GBA hardware or super low level software stuff, like RNG seeds or palette loading'>Backend</span>
+Title | <span title='⭐: Simply removing and adding very specific line OR pulling in a feature branch. ⭐⭐: Require a little more understanding, tutorial does not explicitly state lines to add or remove. ⭐⭐⭐: Anything harder than Intermediate'>Difficulty</span> | <span title='What generation was this feature originally in?'>Gen</span> | <span title='This is fixing a bug in vanilla Emerald'>Bug</span> | <span title='This makes changes to the user interface of the menu. Menus, dropdowns, options, selections, etc.'>UI</span> | <span title='Anything involving items'>Item</span> | <span title='Adds or changes a script functionality'>Script</span> | <span title='Changes or edits anything regarding the overworld'>OW</span> | <span title='Changes the look, feel, or display of something. Has no bearing aside from visual.'>Gfx</span> | <span title='Battling, stats, attacks, and anything else in between'>Battle</span> | <span title='deals with GBA hardware or super low level software stuff, like RNG seeds or palette loading'>Code</span>
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 [Make space for EWRAM Data for Summary screen](https://github.com/pret/pokeemerald/wiki/Make-space-for-EWRAM-Data-for-Summary-screen) | ⭐ |   | 🐛 | 📋 |   |   |   |   |   | 💻
 [Not showing dex entries until getting the Pokédex](https://github.com/pret/pokeemerald/wiki/Not-showing-dex-entries-until-getting-the-Pok%C3%A9dex) | ⭐ |   | 🐛 | 📋 |   |   |   |   |   |  
@@ -30,7 +29,7 @@ Title | <span title='⭐: Simply removing and adding very specific line OR pulli
 [Better Reflection System](https://github.com/pret/pokeemerald/wiki/Reflections) | ⭐ |   | 🐛 |   |   |   | 🌍 | 🎨 |   |  
 [Improve the Loading of Battle Terrain](https://github.com/pret/pokeemerald/wiki/Improve-the-Loading-of-Battle-Terrain) | ⭐⭐ |   | 🐛 |   |   |   |   | 🎨 | ⚔ |  
 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function) | ⭐ |   | 🐛 |   |   |   |   | 🎨 |   | 💻
-[Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155) | ⭐⭐⭐ |   | 🐛 |   |   |   |   |   |   | 💻
+[Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155) | ⭐ |   | 🐛 |   |   |   |   |   |   | 💻
 [Shop Items by Badge Count](https://github.com/pret/pokeemerald/wiki/Shop-Items-By-Badge-Count) | ⭐ | 4 |   | 📋 | 🎒 |   | 🌍 |   |   |  
 [Prompt for reusing Repels](https://github.com/pret/pokeemerald/wiki/Prompt-for-reusing-Repels) | ⭐ | 5 |   | 📋 | 🎒 |   | 🌍 |   |   |  
 [Make Poké Balls usable outside of battles](https://www.pokecommunity.com/showthread.php?p=10539730#post10539730) | ⭐ |   |   | 📋 | 🎒 |   |   | 🎨 |   |  
@@ -309,4 +308,3 @@ Title | <span title='⭐: Simply removing and adding very specific line OR pulli
 [Stair Warps](https://github.com/pret/pokeemerald/wiki/Stair-Warps) | ⭐⭐⭐ |   |   |   |   |   |   |   |   |  
 [Using Affine Animations](https://github.com/pret/pokeemerald/wiki/https://www.pokecommunity.com/showthread.php?t=419851) | ⭐⭐⭐ |   |   |   |   |   |   |   |   |  
 [New Battle Transitions](https://github.com/pret/pokeemerald/wiki/https://www.pokecommunity.com/showpost.php?p=10085164&postcount=1) | ⭐⭐⭐ |   |   |   |   |   |   |   |   |  
-
