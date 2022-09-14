@@ -576,7 +576,20 @@ Fans of Unbound will notice that this is not the same background that is used in
 This branch is using a variant with altered colors, so that is text easier to read, but the original image is provided above. You are free to use either variant, as long as Skeli is credited.
 
 # Support
-If you have read all of the documentation here and still have questions, please [ask a good question](https://www.freecodecamp.org/news/how-to-ask-good-questions-as-a-developer-9f71ff809b63/) in the [pokeemerald](https://discord.gg/yG8zpMVr8x) channel of the pret Discord server. You can tag `psf#2983` and we will try to help if we can.
+
+## Frequently Asked Questions (FAQ)
+
+### `too many arguments to function 'CreateMonIcon'`
+If you are using any branches from [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion) and get this error, it is because pokeemerald-expansion uses one less argument in `CreateMonIcon`. Vanilla Emerald has an argument for dealing with Deoxys forms, but Expansion handles forms in a more elegant way and does not use this argument.
+
+#### [`src/quests.c`](https://github.com/PokemonSanFran/pokeemerald/blob/2ee6a3e8a7070ef017def323e86dad73bb75b85e/src/quests.c#L2196)
+```diff c
+- spriteId = CreateMonIcon(itemId, SpriteCallbackDummy, 20, 132, 0, 1, 1);
++ spriteId = CreateMonIcon(itemId, SpriteCallbackDummy, 20, 132, 0, 1);
+```
+## Other Questions
+
+If you have read all of the documentation here and still have questions, please [ask a good question](https://www.freecodecamp.org/news/how-to-ask-good-questions-as-a-developer-9f71ff809b63/) in the [pokeemerald channel of the pret Discord server](https://discord.gg/yG8zpMVr8x). You can tag `psf#2983` and we will try to help if we can.
 
 # Donations
 If you got some use out of this feature, please consider donating. 
