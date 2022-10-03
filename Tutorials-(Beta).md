@@ -1,14 +1,27 @@
 # Introduction
-This is a list of tutorials that decomp hackers can use in their pokeemerald-based projects. This is intended to be a more sustainable version of the indexes that [Avara](https://www.pokecommunity.com/showthread.php?p=9962099#post9962099) and [Anon822](https://www.pokecommunity.com/showpost.php?p=10354961) maintained. Thank you both for all of your hard work!
+This is a collection of handy modifications for [pokeemerald](https://github.com/pret/pokeemerald). Modifications tend to range in both size and scope and cover all different facets of the games. The goal of this collection is to both share resources among all fan-game developers while also showcasing to newer developers the ease and benefits of switching to decompilation-based projects.
 
-# Updating
-If you create a new tutorial, please test it in vanilla pokeemerald before posting it for public usage. If you want to add your tutorial to this table, just add a new row at the bottom with a link to your tutorial. The home for your tutorial can be anywhere! The pokeemerald wiki is preferred but forum posts such as PokéCommunity are fine.
+This is intended to be a more sustainable version of the indexes that [Avara](https://www.pokecommunity.com/showthread.php?p=9962099#post9962099) and [Anon822](https://www.pokecommunity.com/showpost.php?p=10354961) maintained. Thank you both for all of your hard work!
 
-# Reading
+# [List of Tutorials / Modifications](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-%28Beta%29/_edit#list)
+
+## Before Submitting
+
+1. PLEASE make sure your implementation works in an unchanged/vanilla version of the game.
+2. PLEASE try formatting your tutorial for ease of reading. A good format to follow can be seen in [Rangi's Adding a Pokémon Type & Disabling the Mystery Type](https://github.com/pret/pokeemerald/wiki/Adding-a-Pok%C3%A9mon-Type-&-Disabling-the-Mystery-Type).
+3. Choose a place to submit your tutorial. [Github is preferred](https://github.com/pret/pokeemerald/wiki/_new), but if you can't use GitHub, you can create [a new post in this thread](https://www.pokecommunity.com/newreply.php?do=postreply&t=416647).
+
+## After Submitting
+
+1. Please add your tutorial to the [table](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-%28Beta%29/_edit#list). (Or ask somebody who can, like [psf](https://www.pokecommunity.com/member.php?u=930942) on pokecommunity, or members of [#pokeemerald](https://discord.com/channels/442462691542695948/442465020291317760) in [pret](https://discord.gg/jvTP6MSK).) Adding to the index will help other developers find it quickly and easily.
+2. Publicize your work! Post about it on [reddit](https://www.reddit.com/r/PokemonROMhacks/submit), [twitter](https://twitter.com/compose/tweet), or discord communites like [#pokeemerald](https://discord.com/channels/442462691542695948/442465020291317760) in [pret](https://discord.gg/jvTP6MSK) or [#decomps-disassemblies](https://discord.com/channels/157983957902819328/369552511557697537) in [PokeCommunity](https://discord.gg/KZZ6DjGbQp). Spread the good word, & thanks for the contributuion! ☺️
+
+# Tutorials / Modifications Index
+
 ## Reading this list
 Hovering your mouse over the title of or icons in each column will explain what each column/icon signifies. If a tutorial has [ALT] after it, that means there is more than one way to implement this feature, and another example has been provided.
 
-## Tutorials
+## Tutorial syntax
 Tutorials may use diff syntax to show edits:
 
 ```diff
@@ -17,7 +30,7 @@ Tutorials may use diff syntax to show edits:
 +add green + lines
 ```
 
-# Tutorials
+## List
 
 Title | <span title='⭐: Simply removing and adding very specific line OR pulling in a feature branch. ⭐⭐: Require a little more understanding, tutorial does not explicitly state lines to add or remove. ⭐⭐⭐: Anything harder than Intermediate.'>Difficulty</span> | <span title='What generation was this feature originally in?'>Gen</span> | <span title='This is fixing a bug in vanilla Emerald'>Bug</span> | <span title='This makes changes to the user interface of the menu. Menus, dropdowns, options, selections, etc.'>UI</span> | <span title='Anything involving items'>Item</span> | <span title='Adds or changes a script functionality'>Script</span> | <span title='Changes or edits anything regarding the overworld'>OW</span> | <span title='Changes the look, feel, or display of something. Has no bearing aside from visual.'>Gfx</span> | <span title='Battling, stats, attacks, and anything else in between'>Battle</span> | <span title='deals with GBA hardware or super low level software stuff, like RNG seeds or palette loading'>Code</span>
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
