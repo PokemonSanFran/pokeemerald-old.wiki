@@ -33,14 +33,14 @@ Tutorials may use diff syntax to show edits:
 ## List
 
 ### Table of Contents
-* [Bugs]()
-* [UI]()
-* [Item]()
-* [Scripting]()
-* [Overworld]()
-* [Graphics]()
-* [Battling]()
-* [Code]()
+* [Bugs](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#bugs)
+* [UI](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#ui)
+* [Item](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#item)
+* [Scripting](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#scripting)
+* [Overworld](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#overworld)
+* [Graphics](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#graphics)
+* [Battling](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#battling)
+* [Code](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#code)
 
 ### Bugs
 Fixes a bug in Pokémon Emerald.
