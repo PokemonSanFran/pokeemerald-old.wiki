@@ -67,6 +67,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Improving the WaitForVBlank function](https://github.com/pret/pokeemerald/wiki/Improving-the-WaitForVBlank-function) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   | <span title='Fixes a bug in Pokémon Emerald.'>🐛</span> |   |   |   |   | <span title='Look, feel, or display of the game. Has no bearing aside from visual.'>🎨</span> |   | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>💻</span>
 [Fixing Battle Factory opponent IV Glitch](https://www.pokecommunity.com/showpost.php?p=10188758) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   | <span title='Fixes a bug in Pokémon Emerald.'>🐛</span> |   |   |   |   |   | <span title='Anything involving battles, such as stats, attacks, encounters, etc.'>⚔</span> |  
 [Seeding the RNG properly on startup](https://www.pokecommunity.com/showpost.php?p=10211666&postcount=155) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   | <span title='Fixes a bug in Pokémon Emerald.'>🐛</span> |   |   |   |   |   |   | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>💻</span>
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### UI
 User interface of the game, such as menus, dropdowns, options, selections, etc.
@@ -149,6 +150,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Preset Playable Character Name](https://www.pokecommunity.com/showpost.php?p=10371002) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   | <span title='User interface of the game, such as menus, dropdowns, options, selections, etc.'>📋</span> |   |   |   |   |   |  
 [Emerald Style Gender Select Intro, in [FireRed]](https://www.pokecommunity.com/showpost.php?p=10374094) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   | <span title='User interface of the game, such as menus, dropdowns, options, selections, etc.'>📋</span> |   |   |   |   |   |  
 [UI Helper](https://www.pokecommunity.com/showpost.php?p=10441093) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   | <span title='User interface of the game, such as menus, dropdowns, options, selections, etc.'>📋</span> |   |   |   |   |   |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Item
 Anything involving items.
@@ -188,6 +190,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Changing the Beginning Amount of Money](https://www.pokecommunity.com/showpost.php?p=9967852&postcount=4) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   | <span title='Anything involving items.'>🎒</span> |   |   |   |   |  
 [Feed any number of pokéblocks](https://www.pokecommunity.com/showpost.php?p=10364627) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   | <span title='Anything involving items.'>🎒</span> |   |   |   |   |  
 [Change initial PC items](https://github.com/pret/pokeemerald/wiki/Change-initial-PC-items) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   | <span title='Anything involving items.'>🎒</span> |   |   |   |   |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Scripting
 Anything involving scripting.
@@ -227,6 +230,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Useful Scripting Specials+ [Pokefirered]](https://www.pokecommunity.com/showpost.php?p=10532381) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   | <span title='Anything involving scripting.'>📝</span> |   |   |   |  
 [Useful scripting commands](https://github.com/pret/pokeemerald/wiki/Useful-Scripting-Specials) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   | <span title='Anything involving scripting.'>📝</span> |   |   |   |  
 [Dynamic Trade Names](https://github.com/pret/pokeemerald/wiki/Dynamic-Trade-Names) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   | <span title='Anything involving scripting.'>📝</span> |   |   |   |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Overworld
 Anything involving the overworld.
@@ -277,6 +281,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Allow player to change direction while moving](https://www.pokecommunity.com/showpost.php?p=10402610) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   |   | <span title='Anything involving the overworld.'>🌎</span> |   |   |  
 [Run Custom Scripts on Trainer Sight](https://github.com/pret/pokeemerald/wiki/Trainer-Scripts) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   |   | <span title='Anything involving the overworld.'>🌎</span> |   |   |  
 [Omnidirectional Jump Behavior](https://github.com/pret/pokeemerald/wiki/Omnidirectional-Jump) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   |   |   |   | <span title='Anything involving the overworld.'>🌎</span> |   |   |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Graphics
 Look, feel, or display of the game. Has no bearing aside from visual.
@@ -299,6 +304,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Remove the "Green Flash" screen of the opening's background when the pokemon logo appears](https://www.pokecommunity.com/showpost.php?p=10529424) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   |   |   | <span title='Look, feel, or display of the game. Has no bearing aside from visual.'>🎨</span> |   |  
 [Skipping the Rayquaza Intro](https://www.pokecommunity.com/showpost.php?p=10170833&postcount=92) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   |   |   | <span title='Look, feel, or display of the game. Has no bearing aside from visual.'>🎨</span> |   |  
 [Using Affine Animations](https://github.com/pret/pokeemerald/wiki/https://www.pokecommunity.com/showthread.php?t=419851) | <span title='⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more experienced developers.'>⭐⭐⭐</span> |   |   |   |   |   |   | <span title='Look, feel, or display of the game. Has no bearing aside from visual.'>🎨</span> |   |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Battling
 Anything involving battles, such as stats, attacks, encounters, etc.
@@ -338,6 +344,7 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [How to Create a New Regular Trainer Battle](https://github.com/pret/pokeemerald/wiki/How-to-create-a-new-regular-trainer-battle) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   |   |   |   |   |   | <span title='Anything involving battles, such as stats, attacks, encounters, etc.'>⚔</span> |  
 [How to add a new Pokémon species](https://github.com/pret/pokeemerald/wiki/How-to-add-a-new-Pok%C3%A9mon-species) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   |   |   |   |   |   | <span title='Anything involving battles, such as stats, attacks, encounters, etc.'>⚔</span> |  
 [Smogon Stats](https://www.pokecommunity.com/showpost.php?p=10511734) | <span title='⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more experienced developers.'>⭐⭐⭐</span> |   |   |   |   |   |   |   | <span title='Anything involving battles, such as stats, attacks, encounters, etc.'>⚔</span> |  
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
 
 ### Code
 GBA hardware or background functionality, such as RNG seeds or palette loading.
@@ -355,3 +362,4 @@ Title | <span title='⭐: Simply removing and adding particular lines OR pulling
 [Extra save space with two lines of code](https://github.com/pret/pokeemerald/wiki/Extra-save-space-with-two-lines-of-code) | <span title='⭐: Simply removing and adding particular lines OR pulling in a feature branch. '>⭐</span> |   |   |   |   |   |   |   |   | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>💻</span>
 [Uniquely Shuffle Arrays](https://github.com/pret/pokeemerald/wiki/Uniquely-Shuffle-Array) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   |   |   |   |   |   |   | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>💻</span>
 [printf in mGBA](https://github.com/pret/pokeemerald/wiki/printf-in-mGBA) | <span title='⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. '>⭐⭐</span> |   |   |   |   |   |   |   |   | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>💻</span>
+[⬆️](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta-ver-2)#list)
