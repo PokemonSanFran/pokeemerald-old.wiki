@@ -3,7 +3,7 @@ This is a collection of handy modifications for [pokeemerald](https://github.com
 
 This is intended to be a more sustainable version of the indexes that [Avara](https://www.pokecommunity.com/showthread.php?p=9962099#post9962099) and [Anon822](https://www.pokecommunity.com/showpost.php?p=10354961) maintained. Thank you both for all of your hard work!
 
-# [List of Tutorials / Modifications](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-%28Beta%29/_edit#list)
+# [List of Tutorials / Modifications](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta)#list)
 
 ## Before Submitting
 
@@ -13,7 +13,7 @@ This is intended to be a more sustainable version of the indexes that [Avara](ht
 
 ## After Submitting
 
-1. Please add your tutorial to the [table](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-%28Beta%29/_edit#list). (Or ask somebody who can, like [psf](https://www.pokecommunity.com/member.php?u=930942) on pokecommunity, or members of [#pokeemerald](https://discord.com/channels/442462691542695948/442465020291317760) in [pret](https://discord.gg/jvTP6MSK).) Adding to the index will help other developers find it quickly and easily.
+1. Please add your tutorial to the [table](https://github.com/PokemonSanFran/pokeemerald/wiki/Tutorials-(Beta)#list). (Or ask somebody who can, like [psf](https://www.pokecommunity.com/member.php?u=930942) on pokecommunity, or members of [#pokeemerald](https://discord.com/channels/442462691542695948/442465020291317760) in [pret](https://discord.gg/jvTP6MSK).) Adding to the index will help other developers find it quickly and easily.
 2. Publicize your work! Post about it on [reddit](https://www.reddit.com/r/PokemonROMhacks/submit), [twitter](https://twitter.com/compose/tweet), or discord communites like [#pokeemerald](https://discord.com/channels/442462691542695948/442465020291317760) in [pret](https://discord.gg/jvTP6MSK) or [#decomps-disassemblies](https://discord.com/channels/157983957902819328/369552511557697537) in [PokeCommunity](https://discord.gg/KZZ6DjGbQp). Spread the good word, & thanks for the contributuion! ☺️
 
 # Tutorials / Modifications Index
@@ -31,7 +31,6 @@ Tutorials may use diff syntax to show edits:
 ```
 
 ## List
-<google-sheets-html-origin><meta name="sheets-original-selection" data-sheets-range="A1:K280"><meta name="sheets-banding" data-sheets-range="A1:K280" data-sheets-banding-properties="{&quot;1&quot;:{&quot;1&quot;:{&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:5099745}},&quot;2&quot;:{&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:16777215}},&quot;3&quot;:1,&quot;4&quot;:{&quot;4&quot;:{&quot;1&quot;:2,&quot;2&quot;:14743546}},&quot;5&quot;:1}}"><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Title | <span title='⭐: Simply removing and adding very specific line OR pulling in a feature branch. ⭐⭐: Require a little more understanding of ROM hacking and pokeemerald to use succesfully. ⭐⭐⭐: Can be complex and difficult to implement, should be reserved for more exeperienced developers.'>Difficulty</span> | <span title='Originally came from Generation _ of the main series Pokémon games.'>Gen</span> | <span title='Fixes a bug in Pokémon Emerald.'>Bug</span> | <span title='User interface of the game, such as menus, dropdowns, options, selections, etc.'>UI</span> | <span title='Anything involving items.'>Item</span> | <span title='Anything involving scripting.'>Script</span> | <span title='Anything involving the overworld.'>OW</span> | <span title='Look, feel, or display of the game. Has no bearing aside from visual.'>Gfx</span> | <span title='Anything involving battles, such as stats, attacks, encounters, etc.'>Battle</span> | <span title='GBA hardware or background functionality, such as RNG seeds or palette loading.'>Code</span>
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
