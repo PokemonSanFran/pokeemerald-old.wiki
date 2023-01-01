@@ -575,6 +575,11 @@ Fans of Unbound will notice that this is not the same background that is used in
 
 This branch is using a variant with altered colors, so that is text easier to read, but the original image is provided above. You are free to use either variant, as long as Skeli is credited.
 
+missiri#4895 has also contributed two backgrounds - one matches [Pokedex Plus by TheXaman](https://github.com/TheXaman/pokeemerald/tree/tx_pokedexPlus_hgss), and the other is dark-themed.
+
+![](https://media.discordapp.net/attachments/1058965040214048788/1058965326504677496/quest_menu.png)
+![](https://media.discordapp.net/attachments/1058965040214048788/1058965326722760714/quest_menu10.png)
+
 # Support
 
 ## Frequently Asked Questions (FAQ)
