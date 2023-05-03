@@ -654,6 +654,10 @@ All changes to this project will be documented in this section. The format is ba
 * Constants are used for identifying members of the `sSideQuests` struct, making it easier to identify individual quests. ([MeekRhino#2126](https://github.com/meekrhino))
 * `QuestMenu_GetSetSubquestState` and `subquestmenu` no longer take the ID of the parent quest, and will now only function using the specific ID  of the subquest. Each subquest can be accessed via an assigned constant, cutting down on the amount of code and memorization required to call subquests.
 
+## [1.1.3] - 2023-5-3
+### Fixed
+* Using `QUEST_MENU_COMPLETE_QUEST` did not properly remove the Active state from a quest. · ([791d13b](https://github.com/PokemonSanFran/pokeemerald/commit/791d13bc79824ac1613b1cb011aff25c045e62b3))
+
 ## [1.1.2] - 2022-10-13
 ### Fixed
 * Changed the data type for the member `sprite` within the `SubQuest` and `SideQuest` structs from u8 to u16 to allow sprites with an index higher than 255 to be shown. ([Archie#5000](https://www.youtube.com/channel/UCVVxdZT8jgRHNhmde63G77Q)) · ([74c7e4a](https://github.com/PokemonSanFran/pokeemerald/commit/74c7e4a810ce2c2b1212c8f11248c90ef966f6a3))
