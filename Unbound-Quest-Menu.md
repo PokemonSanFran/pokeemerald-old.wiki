@@ -5,7 +5,7 @@
 
 This is a recreation of [Unbound](https://www.pokecommunity.com/showthread.php?t=382178)'s Quest Menu to use in decomp projects. ghoulslash's [Quest Menu](https://www.pokecommunity.com/showthread.php?t=434462) was used as a base and was modified to mimic Unbound's variant. 
 
-**Thank you very much** to Skeli, ghoulslash, HN, Karathan, Mcboy, Greenphx, BSBob, & MM, who all contributed to this project in some way. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Unbound-Quest-Menu-README-Documentation/_edit#contributions)
+**Thank you very much** to Skeli, ghoulslash, HN, Karathan, Mcboy, Greenphx, BSBob, MM, & Tustin2121 who all contributed to this project in some way. [Please read more about their contributions and support their projects!](https://github.com/PokemonSanFran/pokeemerald/wiki/Unbound-Quest-Menu-README-Documentation/_edit#contributions)
 
 # Features 
 ## Quest States
@@ -554,13 +554,6 @@ Set `QUEST_INFINITY_STONES`'s state to unlocked. There is no reason for this to 
 
 # Known Issues
 
-## Object Fading 
-![Gif displaying the object fade bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)![Gif displaying the object fade functionality in Unbound.](https://user-images.githubusercontent.com/77138753/178154611-2b20821a-3329-4df5-976b-6615e1a3098b.png)
-
-Unbound's Quest Menu has the object in the bottom left corner of the screen fade out when the player enters or leaves a subquest. This feature does not replicate that functionality.
-
-If you can help resolve this issue, please feel free to reach out!
-
 ## Artifacting 
 ![Gif displaying the artifacting bug.](https://user-images.githubusercontent.com/77138753/178154608-5250bfa2-874d-4ad4-b042-a7e3674f59ea.png)
 
@@ -569,16 +562,15 @@ When moving from a quest that displays an object to a quest that displays a non-
 If you can help resolve this issue, please feel free to reach out!
 
 ## Background Image
-![Skeli's FRLG style Quest Menu background.](https://user-images.githubusercontent.com/77138753/178154596-4140cee3-ecb1-4121-8beb-c72431344b65.png)
 
-Fans of Unbound will notice that this is not the same background that is used in Unbound. Skeli was unable to permit for use of that background but was kind enough to provide an alternative background to be used. 
+Fans of Unbound will notice that this is not the same background that is used in Unbound. I was unable to secure permission to use the original background, but several alternatives are provided. You are free to use any variant, as long as the creator is credited.
 
-This branch is using a variant with altered colors, so that is text easier to read, but the original image is provided above. You are free to use either variant, as long as Skeli is credited.
+In order to make the text more accessible, this branch is using a modified version of Skeli's FRLG-themed background. The original is provided below. 
 
-missiri#4895 has also contributed two backgrounds - one matches [Pokedex Plus by TheXaman](https://github.com/TheXaman/pokeemerald/tree/tx_pokedexPlus_hgss), and the other is dark-themed.
-
-![](https://media.discordapp.net/attachments/1058965040214048788/1058965326504677496/quest_menu.png)
-![](https://media.discordapp.net/attachments/1058965040214048788/1058965326722760714/quest_menu10.png)
+|Theme|FRLG|[Pokedex Plus](https://github.com/TheXaman/pokeemerald/tree/tx_pokedexPlus_hgss)|Dark|
+|---|---|---|---|
+|Creator|Skeli|missiri|missiri|
+|Image|![Skeli's FRLG style Quest Menu background](https://user-images.githubusercontent.com/77138753/178154596-4140cee3-ecb1-4121-8beb-c72431344b65.png)|![missiri's Pokedex Plus style Quest Menu background](https://media.discordapp.net/attachments/1058965040214048788/1058965326504677496/quest_menu.png)|![missiri's Dark style Quest Menu background](https://media.discordapp.net/attachments/1058965040214048788/1058965326722760714/quest_menu10.png)|
 
 # Support
 
@@ -644,6 +636,12 @@ We are currently not taking any donations, so please donate to some of our favor
 ## [Raymie Humbert](https://twitter.com/raymieX)
 * Designed the banner header
 
+## [missiri#4895]()
+* Provided two alternate backgrounds
+
+## [Tustin2121](https://github.com/tustin2121)
+* Fixed the object fading issue
+
 # CHANGELOG 
 All changes to this project will be documented in this section. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project tries to adhere to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
@@ -653,6 +651,10 @@ All changes to this project will be documented in this section. The format is ba
 * Magic numbers for subquest ids have been replaced with constants that are relative to the parent quest, allowing for easier addition and removal of subquests. It will no longer be required to renumber every quest to accommodate new or old ones. ([MeekRhino#2126](https://github.com/meekrhino))
 * Constants are used for identifying members of the `sSideQuests` struct, making it easier to identify individual quests. ([MeekRhino#2126](https://github.com/meekrhino))
 * `QuestMenu_GetSetSubquestState` and `subquestmenu` no longer take the ID of the parent quest, and will now only function using the specific ID  of the subquest. Each subquest can be accessed via an assigned constant, cutting down on the amount of code and memorization required to call subquests.
+
+## [1.1.4] - 2023-5-3
+### Fixed
+* Unbound's Quest Menu has the object in the bottom left corner of the screen fade out when the player enters or leaves a subquest. This feature did not replicate that functionality. ([Tustin2121](https://github.com/tustin2121)) · ([c4938c4](https://github.com/PokemonSanFran/pokeemerald/commit/c4938c48d2789b2599f9e22b135a8de9428de714))
 
 ## [1.1.3] - 2023-5-3
 ### Fixed
