@@ -93,10 +93,19 @@ From the root directory of your project, run the following commands in your term
 git remote add psf https://github.com/PokemonSanFran/pokeemerald/ # This adds our team's pokeemerald branch as a remote repo.
 git pull psf unbound-quest-menu #This pulls in the unbound-quest-menu feature branch
 ```
+
+### pokefirered
+Greenphx (Greenphx#5428) has ported this to pokefirered. This manual should function similarly.
+
+```bash
+git remote greenphx https://github.com/Greenphx9/pokefirered/ # This adds our their pokefirered branch as a remote repo.
+git pull greenphx unbound-quest-menu #This pulls in the unbound-quest-menu feature branch
+```
+
 ## Manual merge
 If your project is:
 * Too far behind pokeemerald
-* Using a different base (pokeemerald-expansion or pokefirered)
+* Using a different base (pokeemerald-expansion
 * Some other reason that I can't think of
 
 You can manually implement the features using [the diff between this branch and vanilla pokeemerald](https://github.com/PokemonSanFran/pokeemerald/compare/unbound-quest-menu/) as a guide. You will need to manually edit or create each of these files in your own project to properly recreate the feature.
@@ -388,7 +397,7 @@ If you are adding subquests to a quest that previously did not have them, you wi
 #### Sprites
 Sprites work the same way for subquests as they do for main quests.
 
-## Accessing In Game
+## Accessing In-Game
 Calling the function 
 ```c
 QuestMenu_Init(0, <callback>)
@@ -463,7 +472,7 @@ If `QUEST_INFINITY_STONES` is completed,`gSpecialVar_Result` / `VAR_RESULT` will
 In this example, set `QUEST_INFINITY_STONES`'s state to complete, check to see if `QUEST_INFINITY_STONES` has the complete state, and if so, shower confetti.
 
 #### Extra Macros
-This branch also comes with a series of macros to provide similar functionality, but with shortcuts for easier scripting. They are as follows:
+This branch also comes with a series of macros to provide similar functionality but with shortcuts for easier scripting. They are as follows:
 
 * `returnqueststate`
 
@@ -550,7 +559,7 @@ This can also be used for subquests.
 ```c
 questmenu QUEST_MENU_UNLOCK_QUEST QUEST_QUEST_INFINITY_STONES
 ```
-Set `QUEST_INFINITY_STONES`'s state to unlocked. There is no reason for this to ever be used because it will happen automatically when applying to any other state.
+Set `QUEST_INFINITY_STONES`'s state to unlocked. There is no reason for this ever to be used because it will happen automatically when applying to any other state.
 
 # Known Issues
 
@@ -620,14 +629,17 @@ We are currently not taking any donations, so please donate to some of our favor
 * Helped debug adding the UI background and palette
 
 ## [MCboy#0891](https://github.com/atasro2/pwaa1)
-* Helped debug and refactor implementation of fading text
+* Helped debug and refactor the implementation of fading text
 * Suggested ways to fix the object fading issue
 
-## [Greenphx#5428](https://github.com/Greenphx9) / [MGriffin#3997](https://www.pokecommunity.com/member.php?u=471077) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)
-* Suggested ways reduce size of quests on saveblock2
+## [Greenphx#5428](https://github.com/Greenphx9)
+* Ported this feature to pokefirered
+
+## [MGriffin#3997](https://www.pokecommunity.com/member.php?u=471077) / [Deokishisu#3251](https://www.pokecommunity.com/member.php?u=22062)
+* Suggested ways to reduce the size of quests on saveblock2
 
 ## [BSBob#4144](https://github.com/nielsmittertreiner)
-* Provided implementation for prepend/append of the quest name
+* Provided implementation for prepending/append of the quest name
 
 ## **MM (PSF Developer)**
 * Pointed out that the W stood for Wumbo.
@@ -671,7 +683,7 @@ All changes to this project will be documented in this section. The format is ba
 ## [1.1.0] - 2022-08-06
 ### Added
 * Added a pair of macros for the announcement of starting and ending quests. This will make it easier for players to understand the consequences of their actions and provide tighter testing feedback loops for developers. ([Lunos#4026](https://github.com/LOuroboros)) · ([c3c06d5](https://github.com/PokemonSanFran/pokeemerald/commit/c3c06d52221b7ec883bf4e0442831673412d975a))
-* Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to more easily perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([7b6f345](https://github.com/PokemonSanFran/pokeemerald/commit/7b6f34510f10f508d6f0e42c0a21f82877d489c7))
+* Added a series of macros that check if a quest has a specific state, and performs `goto_if_eq` or `call_if_eq`. This will allow developers to perform more complex scripts based on quest state. ([Lunos#4026](https://github.com/LOuroboros)) · ([7b6f345](https://github.com/PokemonSanFran/pokeemerald/commit/7b6f34510f10f508d6f0e42c0a21f82877d489c7))
 * Added a script command which looks at a quest and returns a value corresponding to the quest's state. This will allow developers to more easily perform more complex scripts based on quest state. · ([d91a61d](https://github.com/PokemonSanFran/pokeemerald/commit/d91a61d87183b6920216a567d61a9d6e9cb1069b))
 
 ### Removed
